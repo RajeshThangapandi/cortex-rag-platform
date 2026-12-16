@@ -1,0 +1,22 @@
+Acme Technologies Employee Handbook
+
+1. Working Hours
+Our standard working hours are 9:30 AM to 6:30 PM, Monday to Friday. Employees must complete 45 hours per week. Core collaboration hours are 11:00 AM to 4:00 PM, during which everyone should be available for meetings.
+
+2. Leave Policy
+Every full-time employee receives 24 paid leaves per year. This includes 12 casual leaves and 12 sick leaves. Sick leave of more than 2 consecutive days requires a medical certificate from a registered doctor. Unused casual leaves can be carried forward to the next year, up to a maximum of 6 days. Unused sick leaves cannot be carried forward.
+
+3. Maternity and Paternity Leave
+Female employees are entitled to 26 weeks of paid maternity leave. Male employees are entitled to 2 weeks of paid paternity leave, which must be taken within 3 months of the child's birth.
+
+4. Remote Work Policy
+Employees may work from home up to 2 days per week after completing their probation period of 6 months. Remote work days must be approved by the reporting manager at least one day in advance. Employees working remotely must be reachable on Slack during core collaboration hours.
+
+5. Learning and Development
+Each employee has an annual learning budget of Rs. 50,000 for courses, certifications, and conferences. Requests must be submitted through the HR portal and approved by the reporting manager before the expense is made.
+
+6. Laptop and Equipment
+All employees receive a company laptop on their first day. Laptops must be returned within 7 days of the last working day. Lost or damaged equipment must be reported to the IT team within 24 hours.
+
+7. Performance Reviews
+Performance reviews happen twice a year, in April and October. Salary revisions are decided during the April review cycle based on performance ratings.
